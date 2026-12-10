@@ -31,6 +31,19 @@
 - 🇸🇦 **Photographer booking platform (Saudi Arabia)** — led two developers on the project.
 - 🇦🇪 **UAE federal government platform (UAE)** — Next.js front end, including the full front-end side of the UAE PASS login.
 
+## 🧭 My journey
+```mermaid
+gitGraph
+  commit id: "Freelance 2020"
+  commit id: "Sonono"
+  commit id: "SwissDevs"
+  commit id: "Your Project"
+  commit id: "Reach Digital"
+  branch ai-ml
+  commit id: "AI Engineering"
+  commit id: "ML Engineering"
+```
+
 ## 💻 Tech Stack:
 <p align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" alt="javascript" width="40" height="40"/> </a>
