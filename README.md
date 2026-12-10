@@ -13,11 +13,18 @@
 - 👨‍💻 I'm constantly learning and exploring new technologies to improve my skills.
 - 🥅 2027 Goals: Contribute more to Open Source projects and learn AI Engineering and ML Engineering
 - ⚡ Fun fact: I'm in love with video games
+- 🤖 I build with AI tools every day: Claude, ChatGPT, Cursor and MCP integrations, plus n8n for automation
 - 💬 Ask me about my experience with React Js and Next, Vue js and nuxt, JavaScript, Typescript , Sass, Tailwind.css, Node js, mongoDB, Express or anything related to web development.
 - 💌 &nbsp;You can shoot me an [email](mailto:eslam.e.hossni@gmail.com)! I'll try to respond as soon as I can
 
 ## My CV/Resume
 📄 You can check out my CV [here](https://drive.google.com/file/d/1LeU0KyU1dShK4b-U-8oAkWrw04Ue-N9e/view?usp=drive_link)!.
+
+## 🚀 Projects I've worked on
+- 🇨🇭 **FC Basel (Switzerland)** — ticketing system, fan shop and live match timeline. I built the football data integration and the front end for the lineups and live timeline (React, Next.js, TypeScript).
+- 🇨🇭 **Fitpass (Switzerland)** — a system for gyms and sports clubs across Switzerland.
+- 🇸🇦 **Photographer booking platform (Saudi Arabia)** — led two developers on the project.
+- 🇦🇪 **UAE federal government platform (UAE)** — Next.js front end, including the full front-end side of the UAE PASS login.
 
 ## 💻 Tech Stack:
 <p align="left">
@@ -48,6 +55,12 @@
   <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Cypress-Light.svg" alt="cypress" width="40" height="40"/> </a>
   <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Postman.svg" alt="postman" width="40" height="40"/> </a>
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg" alt="figma" width="40" height="40"/> </a>
+  <br/>
+  <a href="https://claude.ai" target="_blank" rel="noreferrer"> <img src="assets/icons/claude.svg" alt="claude" width="40" height="40"/> </a>
+  <a href="https://chatgpt.com" target="_blank" rel="noreferrer"> <img src="assets/icons/chatgpt.svg" alt="chatgpt" width="40" height="40"/> </a>
+  <a href="https://cursor.com" target="_blank" rel="noreferrer"> <img src="assets/icons/cursor.svg" alt="cursor" width="40" height="40"/> </a>
+  <a href="https://modelcontextprotocol.io" target="_blank" rel="noreferrer"> <img src="assets/icons/mcp.svg" alt="mcp" width="40" height="40"/> </a>
+  <a href="https://n8n.io" target="_blank" rel="noreferrer"> <img src="assets/icons/n8n.svg" alt="n8n" width="40" height="40"/> </a>
 </p>
 
 ## Watch my contributions get eaten by a snake 🐍
