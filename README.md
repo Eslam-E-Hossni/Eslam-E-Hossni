@@ -8,6 +8,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&vCenter=true&width=620&height=45&lines=Front-End+Developer;React+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+Nuxt;Learning+AI+%26+ML+Engineering" alt="typing animation" />
 
+> **Option 8** — custom animated terminal (made for you, hosted in your own repo)
+
+<img width="100%" src="assets/terminal.svg" alt="Terminal: Islam Emad, Front-End Developer, learning AI and ML Engineering" />
+
+
 ##### motivated, eager to learn, organized, and responsible. I am dedicated to staying informed about the latest tech innovations and industry best practices. My proactive self-learning approach helps me continuously enhance my skills and grow professionally.
 [![Linkedin:Islam](https://img.shields.io/badge/-Islam-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/islam-emad-hossni/)](https://www.linkedin.com/in/islam-emad-hossni/)
 [![Facebook:Islam](https://img.shields.io/badge/-Islam-blue?style=flat-square&logo=facebook&logoColor=white&link=https://www.facebook.com/ESLAM10220/)](https://www.facebook.com/ESLAM10220/)
@@ -25,8 +30,41 @@
 - 💬 Ask me about my experience with React Js and Next, Vue js and nuxt, JavaScript, Typescript , Sass, Tailwind.css, Node js, mongoDB, Express or anything related to web development.
 - 💌 &nbsp;You can shoot me an [email](mailto:eslam.e.hossni@gmail.com)! I'll try to respond as soon as I can
 
+
+> **Option 9** — bio as code
+
+```ts
+const islam = {
+  role: "Front-End Developer",
+  location: "Abu Dhabi, UAE",
+  stack: ["React", "Next.js", "Vue", "Nuxt", "TypeScript"],
+  learning: ["AI Engineering", "ML Engineering"],
+  goals2027: ["Contribute more to open source", "Learn AI & ML engineering"],
+  funFact: "In love with video games",
+};
+```
+
 ## My CV/Resume
 📄 You can check out my CV [here](https://drive.google.com/file/d/1LeU0KyU1dShK4b-U-8oAkWrw04Ue-N9e/view?usp=drive_link)!.
+
+
+> **Option 10** — career as a git graph (drawn by GitHub itself, no external service)
+
+```mermaid
+gitGraph
+  commit id: "Freelance 2020"
+  commit id: "Sonono"
+  commit id: "SwissDevs"
+  commit id: "Your Project"
+  commit id: "Reach Digital"
+  branch ai-ml
+  commit id: "AI Engineering"
+  commit id: "ML Engineering"
+```
+
+> **Option 11** — animated gradient divider between sections (hosted in your own repo)
+
+<img width="100%" height="6" src="assets/divider.svg" alt="" />
 
 ## 💻 Tech Stack:
 <p align="left">
@@ -75,6 +113,15 @@
 > **Option 2** — real contribution snake (this is a sample from another account; yours would use your own contributions)
 
 <img width="100%" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="sample snake" />
+
+> **Option 12** — 3D contribution graph (sample from another account; needs a GitHub Action)
+
+<img width="100%" src="https://raw.githubusercontent.com/yoshi389111/github-profile-3d-contrib/main/docs/demo/profile-night-rainbow.svg" alt="sample 3D contributions" />
+
+> **Option 13** — Pac-Man eating your contributions (sample from another account; needs a GitHub Action)
+
+<img width="100%" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg" alt="sample pacman" />
+
 
 
 <img src="https://raw.githubusercontent.com/Yassin522/Yassin522/master/assets/kyubey.gif" height="40" />
