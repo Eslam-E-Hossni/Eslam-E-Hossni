@@ -71,7 +71,10 @@
 <img width="100%" height="6" src="assets/divider.svg" alt="" />
 
 ## Watch my contributions get eaten by a snake 🐍
-![snake gif](https://user-images.githubusercontent.com/88105077/166116856-9251de7f-d2df-46fd-901b-5920e8047e52.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eslam-E-Hossni/Eslam-E-Hossni/output/github-snake-dark.svg" />
+  <img width="100%" alt="snake eating my contributions" src="https://raw.githubusercontent.com/Eslam-E-Hossni/Eslam-E-Hossni/output/github-snake.svg" />
+</picture>
 
 <img src="https://raw.githubusercontent.com/Yassin522/Yassin522/master/assets/kyubey.gif" height="40" />
 
