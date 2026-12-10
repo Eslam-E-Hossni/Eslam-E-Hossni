@@ -92,8 +92,10 @@ gitGraph
 <img src="https://raw.githubusercontent.com/Yassin522/Yassin522/master/assets/kyubey.gif" height="40" />
 
 ----  
-<p align="left"><img width="45%" align="left" src="https://raw.githubusercontent.com/Eslam-E-Hossni/Eslam-E-Hossni/output/stats.svg" alt="Islam-Emad" /></p>
-<p align="right"><img width="45%" align="right" src="https://raw.githubusercontent.com/Eslam-E-Hossni/Eslam-E-Hossni/output/top-langs.svg" alt="Islam-Emad" /></p>
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/Eslam-E-Hossni/Eslam-E-Hossni/output/stats.svg" alt="Islam Emad's GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/Eslam-E-Hossni/Eslam-E-Hossni/output/top-langs.svg" alt="Islam Emad's most used languages" />
+</p>
 
 <br clear="both"/>
 

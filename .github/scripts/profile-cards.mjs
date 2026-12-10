@@ -1,11 +1,14 @@
-// Builds dist/streak.svg (total contributions, current streak, longest streak)
-// from GitHub's own contribution calendar. No dependencies; needs Node 18+.
-// Usage: GITHUB_TOKEN=... node streak-card.mjs <login> <output.svg>
+// Builds two profile cards from GitHub's own data (no external services):
+//   <outDir>/streak.svg  total contributions, current streak, longest streak
+//   <outDir>/stats.svg   contributions, commits, pull requests, issues, stars
+// Private work is counted where GitHub exposes it: the contribution calendar and
+// the "restricted contributions" total (needs "Include private contributions" on).
+// No dependencies; needs Node 18+.
+// Usage: GITHUB_TOKEN=... node profile-cards.mjs <login> <outDir>
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
-import { dirname } from "node:path";
 
-const [login, outPath = "dist/streak.svg"] = process.argv.slice(2);
-if (!login) throw new Error("usage: streak-card.mjs <login> <output.svg>");
+const [login, outDir = "dist"] = process.argv.slice(2);
+if (!login) throw new Error("usage: profile-cards.mjs <login> <outDir>");
 
 async function gql(query, variables) {
   const res = await fetch("https://api.github.com/graphql", {
@@ -24,25 +27,39 @@ async function gql(query, variables) {
   return json.data;
 }
 
-async function fetchDays() {
-  const { user } = await gql(`query($login:String!){user(login:$login){createdAt}}`, { login });
+async function fetchData() {
+  const { user } = await gql(
+    `query($login:String!){user(login:$login){createdAt name login
+      repositories(ownerAffiliations:OWNER,isFork:false,first:100){nodes{stargazerCount}}}}`,
+    { login },
+  );
   if (!user) throw new Error(`user ${login} not found`);
   const now = new Date();
   const days = [];
+  const totals = { commits: 0, prs: 0, issues: 0, reviews: 0, restricted: 0 };
+  totals.stars = user.repositories.nodes.reduce((sum, repo) => sum + repo.stargazerCount, 0);
   for (let year = new Date(user.createdAt).getUTCFullYear(); year <= now.getUTCFullYear(); year++) {
     const from = `${year}-01-01T00:00:00Z`;
     const to = year === now.getUTCFullYear() ? now.toISOString() : `${year}-12-31T23:59:59Z`;
     const data = await gql(
       `query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){
-        contributionsCollection(from:$from,to:$to){contributionCalendar{
-          weeks{contributionDays{date contributionCount}}}}}}`,
+        contributionsCollection(from:$from,to:$to){
+          totalCommitContributions totalPullRequestContributions totalIssueContributions
+          totalPullRequestReviewContributions restrictedContributionsCount
+          contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}`,
       { login, from, to },
     );
-    for (const week of data.user.contributionsCollection.contributionCalendar.weeks) {
+    const cc = data.user.contributionsCollection;
+    totals.commits += cc.totalCommitContributions;
+    totals.prs += cc.totalPullRequestContributions;
+    totals.issues += cc.totalIssueContributions;
+    totals.reviews += cc.totalPullRequestReviewContributions;
+    totals.restricted += cc.restrictedContributionsCount;
+    for (const week of cc.contributionCalendar.weeks) {
       for (const day of week.contributionDays) days.push({ date: day.date, count: day.contributionCount });
     }
   }
-  return days;
+  return { name: user.name || user.login, days, totals };
 }
 
 export function computeStats(daysIn, todayIso) {
@@ -117,9 +134,41 @@ text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;text-anchor
 `;
 }
 
+export function renderStats(name, total, totals) {
+  const c = { bg: "#141321", accent: "#fe428e", text: "#a9fef7", icon: "#f8d847" };
+  const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const rows = [
+    ["Total Contributions", total],
+    ["Public Commits", totals.commits],
+    ["Private Contributions", totals.restricted],
+    ["Pull Requests", totals.prs],
+    ["Issues", totals.issues],
+    ["Stars Earned", totals.stars],
+  ];
+  const cell = ([label, value], i) => {
+    const x = i < 3 ? 22 : 262;
+    const y = 76 + (i % 3) * 30;
+    return `<circle cx="${x + 4}" cy="${y - 5}" r="4" fill="${c.icon}"/><text x="${x + 18}" y="${y}" class="k" fill="${c.text}">${label}:</text><text x="${x + 210}" y="${y}" class="v" fill="${c.text}">${num(value)}</text>`;
+  };
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="495" height="165" viewBox="0 0 495 165" role="img" aria-label="${esc(name)}'s GitHub stats: ${rows.map(([l, v]) => `${l} ${num(v)}`).join(", ")}">
+<style>
+text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}
+.t{font-size:18px;font-weight:600}.k{font-size:13px;font-weight:700}.v{font-size:13px;font-weight:700;text-anchor:end}
+@keyframes f{from{opacity:0}to{opacity:1}}g.c{animation:f .6s ease-in forwards}
+</style>
+<rect width="495" height="165" rx="4.5" fill="${c.bg}"/>
+<g class="c">
+<text x="25" y="38" class="t" fill="${c.accent}">${esc(name)}'s GitHub Stats</text>
+${rows.map(cell).join("\n")}
+</g>
+</svg>
+`;
+}
+
 const todayIso = new Date().toISOString().slice(0, 10);
-const days = process.env.STREAK_MOCK ? JSON.parse(readFileSync(process.env.STREAK_MOCK, "utf8")) : await fetchDays();
-const stats = computeStats(days, todayIso);
-mkdirSync(dirname(outPath), { recursive: true });
-writeFileSync(outPath, render(stats, todayIso));
-console.log(`streak card written to ${outPath}:`, JSON.stringify(stats));
+const data = process.env.CARDS_MOCK ? JSON.parse(readFileSync(process.env.CARDS_MOCK, "utf8")) : await fetchData();
+const stats = computeStats(data.days, todayIso);
+mkdirSync(outDir, { recursive: true });
+writeFileSync(`${outDir}/streak.svg`, render(stats, todayIso));
+writeFileSync(`${outDir}/stats.svg`, renderStats(data.name, stats.total, data.totals));
+console.log(`cards written to ${outDir}:`, JSON.stringify({ ...stats, totals: data.totals }));
