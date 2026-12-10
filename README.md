@@ -97,4 +97,4 @@ gitGraph
 
 <br clear="both"/>
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=eslam-e-hossni&theme=radical&hide_border=true" alt="GitHub streak" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Eslam-E-Hossni/Eslam-E-Hossni/output/streak.svg" alt="GitHub streak" /></p>
