@@ -1,74 +1,32 @@
-# Hi, I'm Islam Emad 👋
-
-**Front-End Developer · 6+ years building for the web · Abu Dhabi, UAE**
-
-I build fast, maintainable web products with React, Next.js, Vue, Nuxt and TypeScript — and I'm now growing into AI Engineering and Machine Learning Engineering.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Islam%20Emad-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/islam-emad-hossni)
-[![Email](https://img.shields.io/badge/Email-eslam.e.hossni%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:eslam.e.hossni@gmail.com)
-[![CV](https://img.shields.io/badge/CV-View%20resume-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1LeU0KyU1dShK4b-U-8oAkWrw04Ue-N9e/view?usp=drive_link)
+# Hi there..! 👋, and welcome to my GitHub profile!
+##### motivated, eager to learn, organized, and responsible. I am dedicated to staying informed about the latest tech innovations and industry best practices. My proactive self-learning approach helps me continuously enhance my skills and grow professionally.
+[![Linkedin:Islam](https://img.shields.io/badge/-Islam-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/islam-emad-hossni/)](https://www.linkedin.com/in/islam-emad-hossni/)
+[![Facebook:Islam](https://img.shields.io/badge/-Islam-blue?style=flat-square&logo=facebook&logoColor=white&link=https://www.facebook.com/ESLAM10220/)](https://www.facebook.com/ESLAM10220/)
 ![GitHub followers](https://img.shields.io/github/followers/eslam-e-hossni?label=Follow&style=social)
-![Profile views](https://komarev.com/ghpvc/?username=eslam-e-hossni&color=brightgreen&style=flat-square)
+![GitHub stars](https://img.shields.io/github/stars/eslam-e-hossni)
+<img alt = "profile views" src="https://komarev.com/ghpvc/?username=eslam-e-hossni&color=brightgreen">  
 
-## About me
+<img align="right" width="350" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
 
-- 🌱 Currently learning **AI Engineering** and **Machine Learning Engineering**
-- 🥅 Goal: contribute more to open-source projects
-- 👨‍💻 Constantly exploring new technologies to sharpen my skills
-- 🤝 Open to collaborating with other developers and content creators
-- 💬 Ask me about React and Next.js, Vue and Nuxt, JavaScript, TypeScript, Sass, Tailwind CSS, or anything related to web development
+- 🌱 I’m currently learning AI Engineering and Machine Learning Engineering
+- 👨‍🤝‍👨 I’m looking to collaborate with other content creators
+- 👨‍💻 I'm constantly learning and exploring new technologies to improve my skills.
+- 🥅 2024 Goals: Contribute more to Open Source projects
 - ⚡ Fun fact: I'm in love with video games
-- 💌 You can shoot me an [email](mailto:eslam.e.hossni@gmail.com) — I'll try to respond as soon as I can
+- 💬 Ask me about my experience with React Js and Next, Vue js and nuxt, JavaScript, Typescript , Sass, Tailwind.css, Node js, mongoDB, Express or anything related to web development.
+- 💌 &nbsp;You can shoot me an [email](mailto:eslam.e.hossni@gmail.com)! I'll try to respond as soon as I can
 
-## What I've worked on
+## My CV/Resume
+📄 You can check out my CV [here](https://drive.google.com/file/d/1LeU0KyU1dShK4b-U-8oAkWrw04Ue-N9e/view?usp=drive_link)!.
 
-- **FC Basel** — ticketing system, fan shop and live match timeline; I built the football data integration and the front end for the lineup and live timeline (React, Next.js, TypeScript)
-- **Fitpass** — a platform for gyms and sports clubs across Switzerland
-- **Photographer booking platform (Saudi Arabia)** — led two developers on the front end
-- **Open source** — contributor to [Commi](https://github.com/Mahmoud-Emad/commi), an AI-powered Git commit message generator
+## 💻 Tech Stack:
+<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg" alt="jest" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/products/devops" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg" alt="azure devops" width="40" height="40"/> </a> </p>
 
-## Tech stack
+## Watch my contributions get eaten by a snake 🐍
+![snake gif](https://user-images.githubusercontent.com/88105077/166116856-9251de7f-d2df-46fd-901b-5920e8047e52.svg)
 
-**Front end**
+<img src="https://raw.githubusercontent.com/Yassin522/Yassin522/master/assets/kyubey.gif" height="40" />
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
-![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=flat-square&logo=nuxt&logoColor=00DC82)
-![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=flat-square&logo=vuetify&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-
-**Tooling**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-**Back-end basics**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-
-**Currently learning**
-
-![AI Engineering](https://img.shields.io/badge/AI%20Engineering-111827?style=flat-square)
-![Machine Learning Engineering](https://img.shields.io/badge/Machine%20Learning%20Engineering-111827?style=flat-square)
-
-## GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=eslam-e-hossni&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="Islam Emad's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eslam-e-hossni&layout=compact&theme=radical&hide_border=true" alt="Islam Emad's top languages" />
-</p>
+----  
+<p align="left"><img width="45%" align="left" src="https://github-readme-stats.vercel.app/api?username=eslam-e-hossni&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="Islam-Emad" /></p>
+<p align="right"><img width="45%" align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eslam-e-hossni&layout=compact&theme=radical&hide_border=true" alt="Islam-Emad" /></p>
