@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Check out the repository (for the streak card script)
+      - name: Check out the repository (for the card script)
         uses: actions/checkout@v4
 
       - name: Generate snake SVGs from the contribution graph
@@ -29,15 +29,6 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=radical&hide_border=true
-          path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -47,8 +38,8 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate streak card from the contribution calendar
-        run: node .github/scripts/streak-card.mjs "${{ github.repository_owner }}" dist/streak.svg
+      - name: Generate streak and stats cards from GitHub data
+        run: node .github/scripts/profile-cards.mjs "${{ github.repository_owner }}" dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
