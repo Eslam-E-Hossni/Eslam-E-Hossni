@@ -1,4 +1,7 @@
 # Hi there..! 👋, and welcome to my GitHub profile!
+
+<img width="100%" src="assets/terminal.svg" alt="Terminal: Islam Emad, Front-End Developer, learning AI and ML Engineering" />
+
 ##### motivated, eager to learn, organized, and responsible. I am dedicated to staying informed about the latest tech innovations and industry best practices. My proactive self-learning approach helps me continuously enhance my skills and grow professionally.
 [![Linkedin:Islam](https://img.shields.io/badge/-Islam-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/islam-emad-hossni/)](https://www.linkedin.com/in/islam-emad-hossni/)
 [![Facebook:Islam](https://img.shields.io/badge/-Islam-blue?style=flat-square&logo=facebook&logoColor=white&link=https://www.facebook.com/ESLAM10220/)](https://www.facebook.com/ESLAM10220/)
@@ -16,6 +19,8 @@
 - 🤖 I build with AI tools every day: Claude, ChatGPT, Cursor and MCP integrations, plus n8n for automation
 - 💬 Ask me about my experience with React Js and Next, Vue js and nuxt, JavaScript, Typescript , Sass, Tailwind.css, Node js, mongoDB, Express or anything related to web development.
 - 💌 &nbsp;You can shoot me an [email](mailto:eslam.e.hossni@gmail.com)! I'll try to respond as soon as I can
+
+<img width="100%" height="6" src="assets/divider.svg" alt="" />
 
 ## My CV/Resume
 📄 You can check out my CV [here](https://drive.google.com/file/d/1LeU0KyU1dShK4b-U-8oAkWrw04Ue-N9e/view?usp=drive_link)!.
@@ -63,6 +68,8 @@
   <a href="https://n8n.io" target="_blank" rel="noreferrer"> <img src="assets/icons/n8n.svg" alt="n8n" width="40" height="40"/> </a>
 </p>
 
+<img width="100%" height="6" src="assets/divider.svg" alt="" />
+
 ## Watch my contributions get eaten by a snake 🐍
 ![snake gif](https://user-images.githubusercontent.com/88105077/166116856-9251de7f-d2df-46fd-901b-5920e8047e52.svg)
 
@@ -71,3 +78,7 @@
 ----  
 <p align="left"><img width="45%" align="left" src="https://github-readme-stats.vercel.app/api?username=eslam-e-hossni&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="Islam-Emad" /></p>
 <p align="right"><img width="45%" align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eslam-e-hossni&layout=compact&theme=radical&hide_border=true" alt="Islam-Emad" /></p>
+
+<br clear="both"/>
+
+<p align="center"><img src="https://streak-stats.demolab.com?user=eslam-e-hossni&theme=radical&hide_border=true" alt="GitHub streak" /></p>
