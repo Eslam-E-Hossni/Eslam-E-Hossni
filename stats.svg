@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="165" viewBox="0 0 495 165" role="img" aria-label="Islam Emad's GitHub stats: Total Contributions 1,749, Public Commits 129, Private Contributions 1,533, Pull Requests 44, Issues 7, Stars Earned 0">
+<style>
+text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif}
+.t{font-size:18px;font-weight:600}.k{font-size:13px;font-weight:700}.v{font-size:13px;font-weight:700;text-anchor:end}
+@keyframes f{from{opacity:0}to{opacity:1}}g.c{animation:f .6s ease-in forwards}
+</style>
+<rect width="495" height="165" rx="4.5" fill="#141321"/>
+<g class="c">
+<text x="25" y="38" class="t" fill="#fe428e">Islam Emad's GitHub Stats</text>
+<circle cx="26" cy="71" r="4" fill="#f8d847"/><text x="40" y="76" class="k" fill="#a9fef7">Total Contributions:</text><text x="232" y="76" class="v" fill="#a9fef7">1,749</text>
+<circle cx="26" cy="101" r="4" fill="#f8d847"/><text x="40" y="106" class="k" fill="#a9fef7">Public Commits:</text><text x="232" y="106" class="v" fill="#a9fef7">129</text>
+<circle cx="26" cy="131" r="4" fill="#f8d847"/><text x="40" y="136" class="k" fill="#a9fef7">Private Contributions:</text><text x="232" y="136" class="v" fill="#a9fef7">1,533</text>
+<circle cx="266" cy="71" r="4" fill="#f8d847"/><text x="280" y="76" class="k" fill="#a9fef7">Pull Requests:</text><text x="472" y="76" class="v" fill="#a9fef7">44</text>
+<circle cx="266" cy="101" r="4" fill="#f8d847"/><text x="280" y="106" class="k" fill="#a9fef7">Issues:</text><text x="472" y="106" class="v" fill="#a9fef7">7</text>
+<circle cx="266" cy="131" r="4" fill="#f8d847"/><text x="280" y="136" class="k" fill="#a9fef7">Stars Earned:</text><text x="472" y="136" class="v" fill="#a9fef7">0</text>
+</g>
+</svg>

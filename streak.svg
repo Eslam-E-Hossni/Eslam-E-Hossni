@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub streak: 1,749 total contributions, current streak 5, longest streak 21">
+<style>
+text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;text-anchor:middle}
+.n{font-size:28px;font-weight:700}.l{font-size:14px}.d{font-size:12px}
+@keyframes f{from{opacity:0}to{opacity:1}}g.c{animation:f .6s ease-in forwards}
+</style>
+<rect width="495" height="195" rx="4.5" fill="#141321"/>
+<line x1="165" y1="28" x2="165" y2="170" stroke="#a9fef755"/><line x1="330" y1="28" x2="330" y2="170" stroke="#a9fef755"/>
+<g class="c">
+<text x="82.5" y="80" class="n" fill="#fe428e">1,749</text>
+<text x="82.5" y="116" class="l" fill="#fe428e">Total Contributions</text>
+<text x="82.5" y="146" class="d" fill="#a9fef7">Jan 20, 2021 - Present</text>
+<circle cx="247.5" cy="71" r="40" fill="none" stroke="#fe428e" stroke-width="5"/>
+<rect x="232.5" y="19" width="30" height="24" fill="#141321"/>
+<path transform="translate(238.5 18)" fill="#f8d847" d="M9 0c1.5 3.5-1 5.5-2.500 7.500C5 9.500 4 11.500 4 13.500 4 17.100 6.500 20 9 20s5-2.900 5-6.500c0-1.200-.300-2.300-.800-3.300-.600 1.300-1.400 2-2.400 2.300.900-2.700.700-6.900-1.800-12.500z"/>
+<text x="247.5" y="81" class="n" fill="#f8d847">5</text>
+<text x="247.5" y="140" class="l" fill="#f8d847" font-weight="700">Current Streak</text>
+<text x="247.5" y="162" class="d" fill="#a9fef7">Dec 7 - Dec 11</text>
+<text x="412.5" y="80" class="n" fill="#fe428e">21</text>
+<text x="412.5" y="116" class="l" fill="#fe428e">Longest Streak</text>
+<text x="412.5" y="146" class="d" fill="#a9fef7">Oct 22 - Nov 11</text>
+</g>
+</svg>
